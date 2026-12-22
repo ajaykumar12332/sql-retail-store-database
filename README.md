@@ -20,3 +20,20 @@ Design a retail database and write SQL queries to answer revenue, customer and p
 
 ## Tools Used
 SQL
+
+## Query Output Preview
+
+### Database Schema
+![Schema](schema.png)
+
+### Join Query
+![Join Query](join_query.png)
+
+### Aggregation Query
+![Aggregation Query](aggregation_query.png)
+
+### Subquery
+![Subquery](subquery.png)
+
+## Full Report
+[Open the full project report (PDF)](SQL_Retail_Store_Project.pdf)
